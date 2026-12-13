@@ -46,12 +46,4 @@ git clone https://github.com/QuidUtsav/Zeno
 cd Zeno
 pip install -r requirements.txt
 ```
-Create a `.env` file:
-```
-[VARIABLE_NAME]=[what it is]
-```
-Run:
-```bash
-[command to start the backend]
-[command to start the frontend]
-```
+
