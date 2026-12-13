@@ -33,12 +33,15 @@ with two flows.
 4. The answer is returned, and the last 5 turns of each session are kept in
    memory so follow-up questions work.
 ## Stack
+
 | Layer | Technology |
 | ----- | ---------- |
-| Backend | [framework] |
-| LLM | [model / provider] |
-| Frontend | [framework] |
-| Hosting | [where it runs] |
+| Backend | FastAPI, served with Uvicorn |
+| LLM | Llama 3.1 8B Instant via the Groq API |
+| Embeddings | sentence-transformers `all-MiniLM-L6-v2` (384-dim) |
+| Vector database | Pinecone |
+| Document parsing | pypdf (PDF), plain text read (.txt) |
+| Frontend | Static HTML pages (customer chat and admin upload) served by FastAPI 
 
 ## Setup
 ```bash
